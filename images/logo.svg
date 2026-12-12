@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="WinCapsule logo">
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="bottom" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#15803D"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-35 64 64)">
+    <path d="M40 64 V42 a24 24 0 0 1 48 0 V64 Z" fill="url(#top)"/>
+    <path d="M40 64 V86 a24 24 0 0 0 48 0 V64 Z" fill="url(#bottom)"/>
+    <rect x="38" y="61" width="52" height="6" rx="3" fill="#0F172A" opacity="0.85"/>
+    <path d="M50 40 a14 14 0 0 1 10 -12" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.55"/>
+  </g>
+  <g transform="translate(78 78)">
+    <circle cx="20" cy="20" r="20" fill="#FFFFFF"/>
+    <circle cx="20" cy="20" r="16" fill="none" stroke="#0F172A" stroke-width="3.5"/>
+    <path d="M20 11 V20 L26 24" stroke="#0F172A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>
