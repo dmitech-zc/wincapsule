@@ -83,9 +83,9 @@ command so it can run unattended. You can read the whole thing in five minutes.
   monitoring system can read.
 - **Exit codes you can trust:** `0` ok, `1` failed, `2` disk not connected (`skipped`).
   A laptop that travels simply skips the run without hanging or prompting.
-- **Hardened by default.** The installer restricts its ProgramData folder to SYSTEM and
-  Administrators, and every value read from `config.json` is validated before it reaches
-  `wbadmin`.
+- **Hardened by default.** The installer makes its ProgramData folder writable only by SYSTEM
+  and Administrators (Users get read access), and every value read from `config.json` is
+  validated before it reaches `wbadmin`.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
